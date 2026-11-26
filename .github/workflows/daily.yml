@@ -16,6 +16,7 @@ jobs:
       - run: python fetch_data.py
         env:
           APIFOOTBALL_KEY: ${{ secrets.APIFOOTBALL_KEY }}
+          FOOTBALLDATA_KEY: ${{ secrets.FOOTBALLDATA_KEY }}
       - run: |
           git config user.name "bot"
           git config user.email "bot@users.noreply.github.com"
