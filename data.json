@@ -1189,5 +1189,59 @@
    "cards": "n.d. (non disponibile col piano gratuito)",
    "ref": "n.d. (non disponibile col piano gratuito)"
   }
+ ],
+ "2026-11-30": [
+  {
+   "comp": "Serie A · Regular Season - 13",
+   "time": "18:30",
+   "home": "Lecce",
+   "away": "Atalanta",
+   "why": "",
+   "rank": "Lecce: 15º posto, 10 punti in 12 gare\n   ultime 5: P P P N P · gol fatti 0.6, subiti 2.6 a gara\nAtalanta: 12º posto, 15 punti in 12 gare\n   ultime 5: N N P V N · gol fatti 2.2, subiti 2.6 a gara",
+   "abs": "n.d. (non disponibile col piano gratuito)",
+   "xg": "n.d. (non disponibile col piano gratuito)",
+   "corners": "n.d. (non disponibile col piano gratuito)",
+   "cards": "n.d. (non disponibile col piano gratuito)",
+   "ref": "n.d. (non disponibile col piano gratuito)"
+  },
+  {
+   "comp": "Serie B · Regular Season - 14",
+   "time": "20:30",
+   "home": "Catanzaro",
+   "away": "Avellino",
+   "why": "",
+   "rank": "Catanzaro: n.d.\nAvellino: n.d.",
+   "abs": "n.d. (non disponibile col piano gratuito)",
+   "xg": "n.d. (non disponibile col piano gratuito)",
+   "corners": "n.d. (non disponibile col piano gratuito)",
+   "cards": "n.d. (non disponibile col piano gratuito)",
+   "ref": "n.d. (non disponibile col piano gratuito)"
+  },
+  {
+   "comp": "Serie A · Regular Season - 13",
+   "time": "20:45",
+   "home": "Cagliari",
+   "away": "AC Milan",
+   "why": "",
+   "rank": "Cagliari: 11º posto, 16 punti in 12 gare\n   ultime 5: P P P V P · gol fatti 0.8, subiti 2.0 a gara\nAC Milan: 5º posto, 27 punti in 12 gare\n   ultime 5: V P V V V · gol fatti 2.8, subiti 1.4 a gara",
+   "abs": "n.d. (non disponibile col piano gratuito)",
+   "xg": "n.d. (non disponibile col piano gratuito)",
+   "corners": "n.d. (non disponibile col piano gratuito)",
+   "cards": "n.d. (non disponibile col piano gratuito)",
+   "ref": "n.d. (non disponibile col piano gratuito)"
+  },
+  {
+   "comp": "La Liga · Regular Season - 14",
+   "time": "21:00",
+   "home": "Espanyol",
+   "away": "Getafe",
+   "why": "",
+   "rank": "Espanyol: 12º posto, 15 punti in 13 gare\n   ultime 5: P P V N V · gol fatti 0.6, subiti 0.6 a gara\nGetafe: 18º posto, 12 punti in 13 gare\n   ultime 5: N P V P P · gol fatti 0.8, subiti 2.2 a gara",
+   "abs": "n.d. (non disponibile col piano gratuito)",
+   "xg": "n.d. (non disponibile col piano gratuito)",
+   "corners": "n.d. (non disponibile col piano gratuito)",
+   "cards": "n.d. (non disponibile col piano gratuito)",
+   "ref": "n.d. (non disponibile col piano gratuito)"
+  }
  ]
 }
